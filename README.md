@@ -16,7 +16,8 @@
 
 <div align="center">
   
-![Profile Views](https://komarev.com/ghpvc/?username=AVATAR-08&style=for-the-badge&color=blueviolet)
+<img src="https://komarev.com/ghpvc/?username=AVATAR-08&label=Profile%20views&color=0e75b6&style=flat" alt="AVATAR-08" /> 
+
 [![GitHub followers](https://img.shields.io/github/followers/AVATAR-08?style=for-the-badge&color=blue&logo=github)](https://github.com/AVATAR-08)
 
 </div>
@@ -29,7 +30,8 @@
 ### - 💫 𝙰𝙽 𝙰𝙸 / 𝙼𝙻 𝙴𝙽𝙶𝙸𝙽𝙴𝙴𝚁 
 ### - 🔭 𝙲𝚞𝚛𝚛𝚎𝚗𝚝𝚕𝚢 𝚎𝚡𝚙𝚕𝚘𝚛𝚒𝚗𝚐 𝚟𝚊𝚛𝚒𝚘𝚞𝚜 𝚂𝚞𝚋-𝙵𝚒𝚎𝚕𝚍𝚜 𝚘𝚏 𝙰𝙸 𝙸𝚗𝚌𝚕𝚞𝚍𝚒𝚗𝚐 𝙽𝙻𝙿, 𝙻𝙻𝙼𝚜 & 𝙼𝚘𝚛𝚎 
 ### - 📊 𝙻𝙴𝙰𝚁𝙽𝙸𝙽𝙶 𝙱𝚈 𝙱𝚄𝙸𝙻𝙳𝙸𝙽𝙶 𝙿𝚁𝙰𝙲𝚃𝙸𝙲𝙰𝙻 𝙿𝚁𝙾𝙹𝙴𝙲𝚃𝚂 
-### - 🌱 𝙴𝙽𝙷𝙰𝙲𝙷𝙸𝙽𝙶 𝙿𝚁𝙾𝙱𝙻𝙴𝙼 𝚂𝙾𝙻𝚅𝙸𝙽𝙶 & 𝙳𝚂𝙰 - 🚀 𝙾𝙿𝙴𝙽 𝚃𝙾 𝙾𝙿𝙿𝙾𝚁𝚃𝚄𝙽𝙸𝚃𝙸𝙴𝚂 
+### - 🌱 𝙴𝙽𝙷𝙰𝙲𝙷𝙸𝙽𝙶 MY FOUNDATIONS IN 𝙿𝚁𝙾𝙱𝙻𝙴𝙼 𝚂𝙾𝙻𝚅𝙸𝙽𝙶 & 𝙳𝚂𝙰 
+### - 🚀 𝙾𝙿𝙴𝙽 𝚃𝙾 𝙾𝙿𝙿𝙾𝚁𝚃𝚄𝙽𝙸𝚃𝙸𝙴𝚂 IN RELEVANT FIELDS
 ### - 𝙸 𝚊𝚖 𝚎𝚡𝚌𝚒𝚝𝚎𝚍 𝚝𝚘 𝚌𝚘𝚗𝚝𝚒𝚗𝚞𝚎 𝚖𝚢 𝚓𝚘𝚞𝚛𝚗𝚎𝚢 𝚒𝚗 𝙰𝚕 𝚎𝚗𝚐𝚒𝚗𝚎𝚎𝚛𝚒𝚗𝚐 𝚊𝚗𝚍 𝚖𝚊𝚌𝚑𝚒𝚗𝚎 𝚕𝚎𝚊𝚛𝚗𝚒𝚗𝚐, 𝚎𝚡𝚙𝚕𝚘𝚛𝚒𝚗𝚐 𝚗𝚎𝚠 𝚙𝚛𝚘𝚓𝚎𝚌𝚝𝚜 𝚊𝚗𝚍 𝚎𝚡𝚙𝚊𝚗𝚍𝚒𝚗𝚐 𝚖𝚢 𝚜𝚔𝚒𝚕𝚕 𝚜𝚎𝚝. 𝙵𝚎𝚎𝚕 𝚏𝚛𝚎𝚎 𝚝𝚘 𝚛𝚎𝚊𝚌𝚑 𝚘𝚞𝚝 𝚒𝚏 𝚢𝚘𝚞 𝚜𝚑𝚊𝚛𝚎 𝚜𝚒𝚖𝚒𝚕𝚊𝚛 𝚒𝚗𝚝𝚎𝚛𝚎𝚜𝚝𝚜 𝚘𝚛 𝚒𝚏 𝚢𝚘𝚞 𝚑𝚊𝚟𝚎 𝚊𝚗𝚢 𝚌𝚘𝚕𝚕𝚊𝚋𝚘𝚛𝚊𝚝𝚒𝚘𝚗 𝚒𝚍𝚎𝚊𝚜. 𝙻𝚎𝚝'𝚜 𝚌𝚘𝚗𝚗𝚎𝚌𝚝 𝚊𝚗𝚍 𝚒𝚗𝚗𝚘𝚟𝚊𝚝𝚎 𝚝𝚘𝚐𝚎𝚝𝚑𝚎𝚛!
  <!--#####################################################################  TECH STACK SECTION  #########################################################################################-->  
 # 💻 TECH STACK :
@@ -84,7 +86,7 @@
 <tr>
 <td valign="top">
 
-### CLOUD PLATFORMS
+### DEVOPS & CLOUD PLATFORMS
 <img src="https://skillicons.dev/icons?i=aws,gcp" height="40"/>
 </td>
 </tr>
