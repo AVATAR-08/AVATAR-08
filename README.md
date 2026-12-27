@@ -28,9 +28,9 @@
  
 ### - B.Tech CSE (AI & ML) Undergrad From India
 ### -	💫 Aspiring AI / ML Engineer
-### - 🔭 Currently Exploring Sub-Fields Of AI, Including NLP And LLMs
+### - 🔭 Currently Exploring Sub-Fields Of AI, Including NLP & LLMs
 ### - 📊 Learning By Building Practical, Real-World Projects
-### - 🌱 Strengthening My Foundations In Problem-Solving And DSA
+### - 🌱 Strengthening My Foundations In Problem-Solving & DSA
 ### - 🚀 Open To Internships And Opportunities In Relevant Fields
 ### - I Am Excited To Continue My Journey In AI Engineering And Machine Learning By Building New Projects & Expanding My Skill Set. Feel Free To Reach Out If You Share Similar Interests Or Have Collaboration Ideas. Let's Connect & Innovate Together!
 
