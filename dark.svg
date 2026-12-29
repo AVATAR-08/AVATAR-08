@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1180" height="610" viewBox="0 0 1180 610" role="img"
+     aria-label="Editable professional profile banner template with visual identity panel and system information panel. Replace bracketed placeholders with verified profile information.">
+  <title>Professional Profile — Editable Template</title>
+  <desc>A responsive terminal-inspired profile banner. Bracketed fields are placeholders to customize.</desc>
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#030712"/><stop offset="1" stop-color="#0B1220"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A78BFA"/><stop offset=".52" stop-color="#22D3EE"/><stop offset="1" stop-color="#10B981"/>
+      <animate attributeName="x1" values="0;0.15;0" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0.85;1" dur="12s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity=".20"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#8BA5C7" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="10"/>
+      <feOffset dy="7"/><feComponentTransfer><feFuncA type="linear" slope=".18"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="leftClip"><rect x="42" y="82" width="405" height="474" rx="18"/></clipPath>
+    <clipPath id="rightClip"><rect x="469" y="82" width="669" height="474" rx="18"/></clipPath>
+  </defs>
+
+  <rect x="0" y="0" width="1180" height="610" rx="24" fill="url(#base)"/>
+  <rect x="0" y="0" width="1180" height="610" rx="24" fill="url(#grid)"/>
+  <ellipse cx="180" cy="170" rx="270" ry="220" fill="url(#glow)"/>
+  <ellipse cx="1010" cy="470" rx="270" ry="220" fill="url(#glow)" opacity=".65"/>
+  <rect x="1" y="1" width="1178" height="608" rx="23" fill="none" stroke="#26364D" stroke-width="1.5"/>
+  <rect x="2" y="2" width="1176" height="3" rx="2" fill="url(#accent)" opacity=".9"/>
+
+  <!-- Left: visual identity -->
+  <g filter="url(#shadow)">
+    <rect x="42" y="82" width="405" height="474" rx="18" fill="#0F172A" fill-opacity=".84" stroke="#26364D"/>
+    <rect x="42" y="82" width="405" height="48" rx="18" fill="#111C30" fill-opacity=".94"/>
+    <path d="M42 112V130H447V112" fill="#111C30"/>
+    <circle cx="65" cy="106" r="5" fill="#F87171"/>
+    <circle cx="83" cy="106" r="5" fill="#FBBF24"/>
+    <circle cx="101" cy="106" r="5" fill="#34D399"/>
+    <text x="124" y="110" fill="#94A3B8" font-size="11" letter-spacing="1.2" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">VISUAL.MAP</text>
+    <text x="422" y="110" text-anchor="end" fill="#10B981" font-size="9" letter-spacing="1.2" font-family="ui-monospace, monospace">PROFILE</text>
+  </g>
+
+  <g clip-path="url(#leftClip)">
+    <rect x="70" y="154" width="349" height="235" rx="12" fill="#0B1220" fill-opacity=".54" stroke="#26364D" stroke-dasharray="3 5"/>
+    <text x="244" y="183" text-anchor="middle" fill="#94A3B8" font-size="10" letter-spacing="2" font-family="ui-monospace, monospace">IDENTITY / PLACEHOLDER</text>
+    <!-- Abstract dot-matrix silhouette: decorative, not a representation of a real person. -->
+    <g fill="#22D3EE" opacity=".78">
+      <circle cx="164" cy="208" r="1.7" opacity=".35"/><circle cx="190" cy="208" r="1.7" opacity=".35"/><circle cx="203" cy="208" r="1.7" opacity=".35"/><circle cx="216" cy="208" r="1.7" opacity=".35"/><circle cx="294" cy="208" r="1.7" opacity=".35"/><circle cx="333" cy="208" r="1.7" opacity=".35"/><circle cx="177" cy="221" r="1.7" opacity=".35"/><circle cx="216" cy="221" r="1.7" opacity=".35"/><circle cx="242" cy="221" r="1.7" opacity=".35"/><circle cx="255" cy="221" r="1.7" opacity=".35"/><circle cx="268" cy="221" r="1.7" opacity=".35"/><circle cx="151" cy="234" r="1.7" opacity=".35"/><circle cx="229" cy="234" r="1.7" opacity=".35"/><circle cx="268" cy="234" r="1.7" opacity=".35"/><circle cx="294" cy="234" r="1.7" opacity=".35"/><circle cx="307" cy="234" r="1.7" opacity=".35"/><circle cx="320" cy="234" r="1.7" opacity=".35"/><circle cx="151" cy="247" r="1.7" opacity=".72"/><circle cx="177" cy="247" r="1.7" opacity=".72"/><circle cx="190" cy="247" r="1.7" opacity=".72"/><circle cx="203" cy="247" r="1.7" opacity=".72"/><circle cx="281" cy="247" r="1.7" opacity=".72"/><circle cx="320" cy="247" r="1.7" opacity=".72"/><circle cx="164" cy="260" r="1.7" opacity=".72"/><circle cx="203" cy="260" r="1.7" opacity=".72"/><circle cx="229" cy="260" r="1.7" opacity=".72"/><circle cx="242" cy="260" r="1.7" opacity=".72"/><circle cx="255" cy="260" r="1.7" opacity=".72"/><circle cx="333" cy="260" r="1.7" opacity=".72"/><circle cx="216" cy="273" r="1.7" opacity=".72"/><circle cx="255" cy="273" r="1.7" opacity=".72"/><circle cx="281" cy="273" r="1.7" opacity=".72"/><circle cx="294" cy="273" r="1.7" opacity=".72"/><circle cx="307" cy="273" r="1.7" opacity=".72"/><circle cx="164" cy="286" r="1.7" opacity=".72"/><circle cx="177" cy="286" r="1.7" opacity=".72"/><circle cx="190" cy="286" r="1.7" opacity=".72"/><circle cx="268" cy="286" r="1.7" opacity=".72"/><circle cx="307" cy="286" r="1.7" opacity=".72"/><circle cx="333" cy="286" r="1.7" opacity=".72"/><circle cx="151" cy="299" r="1.7" opacity=".72"/><circle cx="190" cy="299" r="1.7" opacity=".72"/><circle cx="216" cy="299" r="1.7" opacity=".72"/><circle cx="229" cy="299" r="1.7" opacity=".72"/><circle cx="242" cy="299" r="1.7" opacity=".72"/><circle cx="320" cy="299" r="1.7" opacity=".72"/><circle cx="203" cy="312" r="1.7" opacity=".72"/><circle cx="242" cy="312" r="1.7" opacity=".72"/><circle cx="268" cy="312" r="1.7" opacity=".72"/><circle cx="281" cy="312" r="1.7" opacity=".72"/><circle cx="294" cy="312" r="1.7" opacity=".72"/><circle cx="151" cy="325" r="1.7" opacity=".72"/><circle cx="164" cy="325" r="1.7" opacity=".72"/><circle cx="177" cy="325" r="1.7" opacity=".72"/><circle cx="255" cy="325" r="1.7" opacity=".72"/><circle cx="294" cy="325" r="1.7" opacity=".72"/><circle cx="320" cy="325" r="1.7" opacity=".72"/><circle cx="333" cy="325" r="1.7" opacity=".72"/><circle cx="177" cy="338" r="1.7" opacity=".72"/><circle cx="203" cy="338" r="1.7" opacity=".72"/><circle cx="216" cy="338" r="1.7" opacity=".72"/><circle cx="229" cy="338" r="1.7" opacity=".72"/><circle cx="307" cy="338" r="1.7" opacity=".72"/><circle cx="190" cy="351" r="1.7" opacity=".72"/><circle cx="229" cy="351" r="1.7" opacity=".72"/><circle cx="255" cy="351" r="1.7" opacity=".72"/><circle cx="268" cy="351" r="1.7" opacity=".72"/><circle cx="281" cy="351" r="1.7" opacity=".72"/>
+    </g>
+    <path d="M192 300 Q184 265 204 244 Q225 221 247 224 Q279 226 292 252 Q303 275 291 300 L306 337 Q273 361 244 361 Q208 358 179 337Z"
+          fill="none" stroke="#A78BFA" stroke-opacity=".8" stroke-width="1.5" stroke-dasharray="2 5"/>
+    <path d="M174 371 Q183 330 211 326 Q245 346 280 326 Q311 336 320 371" fill="none" stroke="#22D3EE" stroke-opacity=".65" stroke-width="1.5"/>
+    <path d="M72 197H417" stroke="#26364D" stroke-opacity=".7"/>
+    <path d="M72 374H417" stroke="#26364D" stroke-opacity=".7"/>
+    <rect x="72" y="389" width="343" height="1" fill="#26364D"/>
+  </g>
+
+  <text x="244" y="421" text-anchor="middle" fill="#F8FAFC" font-size="22" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">[YOUR NAME]</text>
+  <text x="244" y="448" text-anchor="middle" fill="#22D3EE" font-size="12" letter-spacing=".6" font-family="ui-monospace, monospace">[PROFESSIONAL HEADLINE]</text>
+  <text x="244" y="484" text-anchor="middle" fill="#94A3B8" font-size="11" font-family="ui-monospace, monospace">~/profile $ build --with-purpose</text>
+  <rect x="169" y="509" width="150" height="3" rx="2" fill="url(#accent)" opacity=".8">
+    <animate attributeName="opacity" values=".35;.9;.35" dur="4.8s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Right: system information -->
+  <g filter="url(#shadow)">
+    <rect x="469" y="82" width="669" height="474" rx="18" fill="#0F172A" fill-opacity=".86" stroke="#26364D"/>
+    <rect x="469" y="82" width="669" height="48" rx="18" fill="#111C30" fill-opacity=".96"/>
+    <path d="M469 112V130H1138V112" fill="#111C30"/>
+    <text x="495" y="110" fill="#F8FAFC" font-size="12" letter-spacing="1.8" font-weight="700" font-family="ui-monospace, monospace">SYSTEM.INFO</text>
+    <circle cx="1098" cy="106" r="4" fill="#10B981"/>
+    <text x="1087" y="110" text-anchor="end" fill="#10B981" font-size="9" letter-spacing="1" font-family="ui-monospace, monospace">READY</text>
+  </g>
+
+  <text x="497" y="160" fill="#22D3EE" font-size="11" font-family="ui-monospace, monospace">developer@profile:~$ ./profile.sh</text>
+  <text x="497" y="191" fill="#94A3B8" font-size="10" font-family="ui-monospace, monospace">IDENTITY</text>
+  <text x="645" y="191" fill="#F8FAFC" font-size="14" font-weight="700" font-family="ui-monospace, monospace">[YOUR NAME]</text>
+  <path d="M497 205H1110" stroke="#26364D"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">
+    <text x="497" y="235" fill="#22D3EE">ROLE</text><text x="645" y="235" fill="#F8FAFC">[PRIMARY ROLE / SPECIALTY]</text>
+    <text x="497" y="269" fill="#22D3EE">FOCUS</text><text x="645" y="269" fill="#F8FAFC">[CORE PROFESSIONAL FOCUS]</text>
+    <text x="497" y="303" fill="#22D3EE">STACK</text><text x="645" y="303" fill="#F8FAFC">[SELECTED VERIFIED TECHNOLOGIES]</text>
+    <text x="497" y="337" fill="#22D3EE">BUILDING</text><text x="645" y="337" fill="#F8FAFC">[PROJECT OR CURRENT WORK, IF ANY]</text>
+    <text x="497" y="371" fill="#22D3EE">BASE</text><text x="645" y="371" fill="#F8FAFC">[LOCATION, OPTIONAL]</text>
+  </g>
+
+  <path d="M497 391H1110" stroke="#26364D"/>
+  <text x="497" y="419" fill="#94A3B8" font-size="10" letter-spacing="1.4" font-family="ui-monospace, monospace">SELECTED SIGNALS</text>
+  <g font-family="ui-monospace, monospace" font-size="10.5">
+    <rect x="497" y="434" width="145" height="29" rx="7" fill="#A78BFA" fill-opacity=".10" stroke="#A78BFA" stroke-opacity=".42"/>
+    <circle cx="510" cy="448.5" r="3" fill="#A78BFA"/><text x="520" y="452" fill="#F8FAFC">[SKILL / AREA]</text>
+    <rect x="652" y="434" width="145" height="29" rx="7" fill="#22D3EE" fill-opacity=".09" stroke="#22D3EE" stroke-opacity=".42"/>
+    <circle cx="665" cy="448.5" r="3" fill="#22D3EE"/><text x="675" y="452" fill="#F8FAFC">[SKILL / AREA]</text>
+    <rect x="807" y="434" width="145" height="29" rx="7" fill="#10B981" fill-opacity=".09" stroke="#10B981" stroke-opacity=".42"/>
+    <circle cx="820" cy="448.5" r="3" fill="#10B981"/><text x="830" y="452" fill="#F8FAFC">[SKILL / AREA]</text>
+  </g>
+  <text x="497" y="499" fill="#94A3B8" font-size="10" font-family="ui-monospace, monospace">LINKS</text>
+  <text x="645" y="499" fill="#22D3EE" font-size="10.5" font-family="ui-monospace, monospace">[GITHUB]  ·  [PORTFOLIO]  ·  [CONTACT]</text>
+  <text x="497" y="531" fill="#94A3B8" font-size="9" font-family="ui-monospace, monospace">EDIT BRACKETED FIELDS · REMOVE ANY FIELD WITHOUT VERIFIED DATA</text>
+
+  <!-- Fine scanline and quiet signal marker -->
+  <rect x="42" y="82" width="1096" height="1" fill="#22D3EE" opacity=".14">
+    <animate attributeName="y" values="82;555;82" dur="18s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="1120" cy="578" r="2" fill="#22D3EE">
+    <animate attributeName="opacity" values=".25;1;.25" dur="3.5s" repeatCount="indefinite"/>
+  </circle>
+</svg>

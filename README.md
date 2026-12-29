@@ -1,148 +1,70 @@
-<table width="100%">
-<tr>
-<td align="center" valign="middle">
- 
-[![Typing SVG](https://readme-typing-svg.demolab.com?lines=HEY%2C+I+AM+PRATYUSH+RAJ+;AI+ENGINEER+%7C+ML+ENGINEER+%7C+NLP+ENGINEER+%7C;BUILDING+PRACTICAL+AI+PROJECTS!;OPEN+TO+OPPORTUNITIES🚀+&font=Cambria&color=21F9FF&weight=100&size=46&center=true&width=1000&height=100&duration=2000&pause=1000")](https://git.io/typing-svg)
+<!--
+  GitHub Profile README template
+  Replace bracketed placeholders with information you can verify.
+  Delete any section that does not apply. Do not leave unsupported claims.
+-->
 
-</td>
-</tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./light.svg">
+  <img src="./dark.svg" alt="Editable professional profile banner. Replace bracketed placeholders in dark.svg and light.svg with your profile information.">
+</picture>
 
-<p  align="center">
-<img class="coding-gif" align="center" alt="coding" width="500" src="https://media1.tenor.com/m/C1r3YSmu4IQAAAAC/coding.gif"/>
-</p>
+# [Your Name]
 
- <!--#####################################################################    VIEWRS COUNT   ############################################################################################-->
+[One- or two-sentence introduction: what you do, the problems you work on, and the kind of work you care about. Keep this factual and specific.]
 
-<div align="center">
-  
-<img src="https://komarev.com/ghpvc/?username=AVATAR-08&label=Profile%20views&color=0e75b6&style=flat" alt="AVATAR-08" /> 
+## Focus
 
-[![GitHub followers](https://img.shields.io/github/followers/AVATAR-08?style=for-the-badge&color=blue&logo=github)](https://github.com/AVATAR-08)
+[Describe your strongest professional areas. Remove this section if you do not have enough information to make it useful.]
 
-</div>
+- **[Area of focus]** — [Short factual description.]
+- **[Area of focus]** — [Short factual description.]
+- **[Area of focus]** — [Short factual description.]
 
- <!--#####################################################################    ABOUT SECTION   ###########################################################################################-->
+## Experience
 
-# Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) I AM  PRATYUSH RAJ ! 
- 
-### - B.Tech CSE (AI & ML) Undergrad From India
-### -	💫 Aspiring AI / ML Engineer
-### - 🔭 Currently Exploring Sub-Fields Of AI, Including NLP & LLMs
-### - 📊 Learning By Building Practical, Real-World Projects
-### - 🌱 Strengthening My Foundations In Problem-Solving & DSA
-### - 🚀 Open To Internships And Opportunities In Relevant Fields
-### - I Am Excited To Continue My Journey In AI Engineering And Machine Learning By Building New Projects & Expanding My Skill Set. Feel Free To Reach Out If You Share Similar Interests Or Have Collaboration Ideas. Let's Connect & Innovate Together!
+<!-- Add only verified roles. Omit dates, employers, or descriptions that are not available. -->
 
- <!--#####################################################################  TECH STACK SECTION  #########################################################################################-->  
-# 💻 TECH STACK :
+### [Role] · [Company or organization]
+[Dates, if known]
 
-<div align="center"> 
-<table width="100%">
-<tr>
-<td valign="top">
+[One or two concise sentences describing the scope of your work. Avoid unsupported metrics or claims.]
 
-### PROGRAMMING LANGUAGES
-<img src="https://skillicons.dev/icons?i=python,c,java,html" height="40"/>
-</td>
-</tr>
+## Featured projects
 
-<tr>
-<td  valign="top">
+<!-- Include only projects you can substantiate. Link only to real project URLs. -->
 
-### DATABASES
-<img src="https://skillicons.dev/icons?i=mysql" height="40"/>
-</td>
-</tr>
+### [Project name](https://github.com/[your-username]/[repository])
+[Brief factual description of the project, your contribution, and its purpose.]
 
-<tr>
-<td  valign="top">
+### [Project name](https://github.com/[your-username]/[repository])
+[Brief factual description of the project, your contribution, and its purpose.]
 
-### AI&ML
-<p align="center">
-  <img src="https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" />
-  <img src="https://img.shields.io/badge/Deep%20Learning-102230?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" />
-  <img src="https://img.shields.io/badge/NLP-102230?style=for-the-badge&logo=spacy&logoColor=09A3D5" />
-  <img src="https://img.shields.io/badge/LLMs-102230?style=for-the-badge&logo=openai&logoColor=white" />
-</p>
-<p align="left">
-  <p align="left">
- 
-</p>
-</td>
-</tr>
+## Engineering stack
 
-<tr>
-<td valign="top">
+<!-- Keep only technologies you have actually used. Group them in a way that fits your work. -->
 
-### LIBRARIES & FRAMEWORKS
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="45"/>
-<img src="https://cdn.simpleicons.org/scikitlearn/F7931E" height="40"/>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow" height="40"/>
-</td>
-</tr>
+- **Languages:** [Language], [Language]
+- **Frameworks & platforms:** [Technology], [Technology]
+- **Data & infrastructure:** [Technology], [Technology]
+- **Tools & practices:** [Tool], [Practice]
 
-<tr>
-<td valign="top">
+## Writing and content
 
-### DEVOPS & CLOUD PLATFORMS
-<img src="https://skillicons.dev/icons?i=aws,gcp" height="40"/>
-</td>
-</tr>
+<!-- Optional: remove this section if you do not publish writing or other content. -->
 
-<tr>
-<td valign="top">
+- [Title of article or resource](https://example.com) — [Short description.]
 
-### TOOLS
-<img src="https://skillicons.dev/icons?i=git,github,vscode,anaconda,linux" height="40"/>
-</td>
-</tr>
-</table>
-</div>
+## Connect
 
-<!--############################################################################### 📊 GitHub Stats:  ###################################################################################-->
-# 📊 GITHUB STATISTICS
+<!-- Keep only links that belong to you. Replace every example URL. -->
 
-<p align="center">
-<img src="https://github-readme-stats-9ecw.vercel.app/api?username=AVATAR-08&show_icons=true&theme=tokyonight&hide_border=true"
-    width="49%" alt="GITHUB STATS"
-<br>  
-<img src="https://streak-stats.demolab.com/?user=AVATAR-08&theme=tokyonight&hide_border=true"
-    width="49%"
-</p>
+- [GitHub](https://github.com/[your-username])
+- [LinkedIn](https://www.linkedin.com/in/[your-profile])
+- [Portfolio](https://[your-domain])
+- [Email](mailto:[your-email])
 
-<p align="center">
-  <img src="https://github-readme-stats-9ecw.vercel.app/api/top-langs/?username=AVATAR-08&layout=compact&theme=tokyonight&hide_border=true"
-    width="60%"  alt="TOP LANGUAGES"/>
-</p>
+---
 
-<!--############################################################################## 📈 Contribution Graph ################################################################################-->
-
-<p align="center">
-  <img src="https://github-readme-activity-graph-sigma-mauve.vercel.app/graph?username=AVATAR-08&theme=tokyo-night&hide_border=true"
-    width="98%" alt="GitHub Activity Graph" />
-</p>
-
-<!--####################################################################################################################################################################################-->
- 
-# 🌐 CONNECT WITH ME
-
-<p align="center"> 
-<a href="mailto:shubhampy005@gmail.com">
-  <img src="https://skillicons.dev/icons?i=gmail" height="40"/>
-</a>
-
-<a href="https://github.com/AVATAR-08">
-  <img src="https://skillicons.dev/icons?i=github" height="40"/>
-</a>
-
-<a href="https://linkedin.com/in/pratyush--raj">
-  <img src="https://skillicons.dev/icons?i=linkedin" height="40"/>
-</a>
-
-<a href="https://www.leetcode.com/avatar-08" target="blank">
-<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="avatar-08" height="40" width="40" />
-</a>
-</p>
+<sub>Thanks for stopping by. This profile is a work in progress.</sub>
