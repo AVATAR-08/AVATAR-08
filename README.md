@@ -27,7 +27,7 @@
 # Hii ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) I AM  PRATYUSH RAJ ! 
  
 ### - B.Tech CSE (AI & ML) Undergrad From India
-### -	💫 Aspiring AI / ML Engineer
+### -	💫 An Aspiring AI / ML Engineer
 ### - 🔭 Currently Exploring Sub-Fields Of AI, Including NLP & LLMs
 ### - 📊 Learning By Building Practical, Real-World Projects
 ### - 🌱 Strengthening My Foundations In Problem-Solving & DSA
